@@ -1,0 +1,2 @@
+Rota final encontrada:
+v_0 v_2 v_3 v_4 v_1 v_0 
